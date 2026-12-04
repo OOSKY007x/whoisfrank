@@ -60,7 +60,7 @@ export const projects: Project[] = [
     stack: "python, fastapi, three.js, vercel",
     closed: true,
     code: "https://github.com/OOSKY007x/mathelligence-portfolio",
-    live: "",
+    live: "https://mathelligence.vercel.app",
   },
   {
     name: "if2 co-op",
@@ -77,8 +77,8 @@ export const projects: Project[] = [
       "The site you are reading. A detective desk in Three.js WebGPU: red yarn steers the camera between exhibits, and a torn photo assembles into the subject at the end.",
     stack: "next.js, three.js, webgpu, lettra",
     closed: false,
-    code: "",
-    live: "",
+    code: "https://github.com/OOSKY007x/whoisfrank",
+    live: "https://whoisfrank.vercel.app",
   },
 ];
 
